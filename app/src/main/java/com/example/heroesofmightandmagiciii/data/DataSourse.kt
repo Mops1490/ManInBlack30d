@@ -25,6 +25,19 @@ class DataSourse() {
             Topic(R.string.a16, R.drawable._feca066_4bfa_4635_b2be_60fdb3d2986c),
             Topic(R.string.a17, R.drawable.c865e9a7_5feb_4fcf_be9f_a691de5fdeff),
             Topic(R.string.a18, R.drawable.ef4ed1c1_34bc_4d69_9c6b_9f315a3a96a7),
+            Topic(R.string.a19, R.drawable._8a79056_7015_4b53_9194_b7880889c771),
+            Topic(R.string.a20, R.drawable.b616600d_4cd6_4873_81c6_9131c01a9e17),
+            Topic(R.string.a21, R.drawable._b9ca2d0_11f2_41ee_8bba_34951853996b),
+            Topic(R.string.a22, R.drawable._a800673_0c38_4926_8db5_9ecfcd2aa1d6),
+            Topic(R.string.a23, R.drawable._2f54738_6cac_493d_88fc_9d1a1ed0efae),
+            Topic(R.string.a24, R.drawable.ac9716a1_4ce6_41d7_8488_aeeebc23dbbb),
+            Topic(R.string.a25, R.drawable.__2025_11_21__14_44_49),
+            Topic(R.string.a26, R.drawable.__2025_11_21__14_43_05__1_),
+            Topic(R.string.a27, R.drawable.__2025_11_21__14_41_25__1_),
+            Topic(R.string.a28, R.drawable.__2025_11_21__14_41_39__1_),
+            Topic(R.string.a29, R.drawable.__2025_11_21__14_44_43__1_,),
+            Topic(R.string.a30, R.drawable._feca066_4bfa_4635_b2be_60fdb3d2986c,),
+
 
             )
 
