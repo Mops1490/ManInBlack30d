@@ -60,21 +60,18 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            // Состояние для отслеживания темы (светлая/темная)
             var isDarkTheme by remember { mutableStateOf(false) }
 
-            // Передаем состояние в тему приложения
             HeroesOfMightAndMagicIIITheme(darkTheme = isDarkTheme) {
                 Column(modifier = Modifier.fillMaxSize()) {
                     TopHeaderBar(
-                        // Передаем функцию для изменения состояния в заголовок
+
                         onThemeToggle = { isDarkTheme = !isDarkTheme }
                     )
                     Surface(
                         modifier = Modifier
                             .weight(1f)
                             .fillMaxWidth(),
-                        // Цвет фона основного контента будет меняться в зависимости от темы
                         color = MaterialTheme.colorScheme.background
                     ) {
                         AffirmationsApp()
@@ -85,17 +82,15 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// Отдельная функция для верхнего блока (всегда темный)
 @Composable
 fun TopHeaderBar(
     modifier: Modifier = Modifier,
-    onThemeToggle: () -> Unit // Функция обратного вызова для переключения
+    onThemeToggle: () -> Unit
 ) {
     Surface(
         modifier = modifier
             .fillMaxWidth()
             .statusBarsPadding(),
-        // Жестко задаем черный фон (Black)
         color = Black
     ) {
         Row(
@@ -115,7 +110,6 @@ fun TopHeaderBar(
             )
             Text(
                 text = "Кунц-камера",
-                // Жестко задаем белый цвет текста (White)
                 color = White,
                 fontSize = 20.sp,
                 fontWeight = FontWeight.Bold,
@@ -123,12 +117,10 @@ fun TopHeaderBar(
                     .padding(start = 16.dp)
                     .weight(1f)
             )
-            // Кнопка переключения темы
             IconButton(onClick = onThemeToggle) {
                 Icon(
                     imageVector = Icons.Default.Settings,
                     contentDescription = "Переключить тему",
-                    // Жестко задаем белый цвет иконки (White)
                     tint = White
                 )
             }
@@ -200,14 +192,12 @@ fun AffirmationCard(affirmation: Topic, modifier: Modifier = Modifier) {
                         .weight(1f),
                     fontSize = 14.sp,
                     style = MaterialTheme.typography.headlineSmall,
-                    // Цвет текста будет меняться с темой
                     color = MaterialTheme.colorScheme.onSurface
                 )
                 IconButton(onClick = { expanded = !expanded }) {
                     Icon(
                         imageVector = if (expanded) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown,
                         contentDescription = if (expanded) stringResource(R.string.collapse_button_content_description) else stringResource(R.string.expand_button_content_description),
-                        // Цвет иконки будет меняться с темой
                         tint = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
@@ -218,7 +208,6 @@ fun AffirmationCard(affirmation: Topic, modifier: Modifier = Modifier) {
                     text = context.getString(affirmation.descriptionResourceId),
                     modifier = Modifier.padding(16.dp),
                     style = MaterialTheme.typography.bodyMedium,
-                    // Цвет описания будет меняться с темой
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
